@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
